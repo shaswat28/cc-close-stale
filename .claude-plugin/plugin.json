@@ -1,0 +1,16 @@
+{
+  "name": "close-stale",
+  "version": "0.1.0",
+  "description": "One command to clean up after Claude Code sessions: shut down stale iOS simulators and stop Claude chats idle too long.",
+  "author": {
+    "name": "shaswat28"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "ios-simulator",
+    "cleanup",
+    "sessions"
+  ]
+}

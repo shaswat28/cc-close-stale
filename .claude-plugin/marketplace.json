@@ -1,0 +1,21 @@
+{
+  "name": "cc-close-stale",
+  "owner": {
+    "name": "shaswat28"
+  },
+  "metadata": {
+    "description": "One command to clean up after Claude Code sessions: shut down stale iOS simulators and stop Claude chats idle too long.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "close-stale",
+      "description": "One command to clean up after Claude Code sessions: shut down stale iOS simulators and stop Claude chats idle too long.",
+      "version": "0.1.0",
+      "author": {
+        "name": "shaswat28"
+      },
+      "source": "."
+    }
+  ]
+}
